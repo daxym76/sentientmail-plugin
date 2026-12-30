@@ -18,5 +18,6 @@
     "crm"
   ],
   "privacyPolicyUrl": "https://sentientmail.com/privacy.html",
-  "displayName": "SentientMail"
+  "displayName": "SentientMail",
+  "icon": "./.claude-plugin/icon.png"
 }
