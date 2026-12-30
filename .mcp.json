@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "sentientmail": {
+      "type": "http",
+      "url": "https://app.sentientmail.com/api/mcp"
+    }
+  }
+}

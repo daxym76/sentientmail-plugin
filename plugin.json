@@ -1,0 +1,49 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "sentientmail",
+  "version": "1.0.0",
+  "description": "Run your email marketing from your AI agent: write campaigns, build audiences, plan tests and read results in SentientMail.",
+  "author": {
+    "name": "SentientMail",
+    "email": "support@sentientmail.com",
+    "url": "https://sentientmail.com"
+  },
+  "homepage": "https://sentientmail.com",
+  "repository": "https://github.com/daxym76/sentientmail-plugin",
+  "license": "MIT",
+  "keywords": [
+    "email",
+    "email-marketing",
+    "newsletter",
+    "campaigns",
+    "crm"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "SentientMail",
+        "shortDescription": "Run your email marketing",
+        "longDescription": "Connect your SentientMail account and work on email in plain language. Draft a campaign with your brand kit, choose who receives it and see the real audience size after consent and suppression, set up a sending domain, plan a test, and read results. You choose which permissions the connection gets, and your account's approval setting decides whether a person reviews a send before it goes out. Sends you launch reach real people.",
+        "developerName": "SentientMail",
+        "category": "Productivity",
+        "capabilities": [
+          "Draft email campaigns",
+          "Build audiences",
+          "Plan email tests",
+          "Read campaign results"
+        ],
+        "websiteURL": "https://sentientmail.com",
+        "supportURL": "https://sentientmail.com/support.html",
+        "privacyPolicyURL": "https://sentientmail.com/privacy.html",
+        "termsOfServiceURL": "https://sentientmail.com/terms.html",
+        "defaultPrompt": [
+          "Draft an email announcing our spring sale.",
+          "How did my last campaign perform?",
+          "Is my account ready to send?"
+        ],
+        "composerIcon": "./assets/icon.png",
+        "logo": "./assets/icon.png"
+      }
+    }
+  }
+}

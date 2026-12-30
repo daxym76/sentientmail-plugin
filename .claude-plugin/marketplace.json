@@ -1,0 +1,15 @@
+{
+  "name": "sentientmail-plugins",
+  "owner": {
+    "name": "SentientMail",
+    "email": "support@sentientmail.com"
+  },
+  "description": "SentientMail plugins for AI agents.",
+  "plugins": [
+    {
+      "name": "sentientmail",
+      "source": "./",
+      "description": "Run your email marketing from your AI agent: write campaigns, build audiences, plan tests and read results in SentientMail."
+    }
+  ]
+}
