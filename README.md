@@ -12,7 +12,7 @@ The plugin contains only text and configuration. It has no scripts, hooks or bac
 ## Before you connect it
 
 - You need a SentientMail account.
-- When you sign in, you choose what the agent may do and which group of tools it sees. You can change the tools or disconnect later in Settings, Connected apps.
+- When you sign in, you choose what the agent may do. Most apps also let you pick which group of tools it sees. An account admin can change the tools or disconnect the app later in Settings, Connected apps.
 - **Some tools act on real people.** With the matching permission, an agent can send email, publish a landing page or start a journey. Your account's approval setting decides whether a person reviews a send first, or whether the agent can send by itself.
 - Your agent sends the requests you make, and the content they need, to SentientMail. What SentientMail returns, which can include contact details if you allow it, is handled by your AI provider under its own terms.
 
