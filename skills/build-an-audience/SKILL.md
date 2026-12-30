@@ -33,5 +33,6 @@ of this guide.
    suppression_list_ids, then confirm the result with
    `preview_send_recipients`. Never work around suppression.
 7. Changing a table or segment that a scheduled send, a published journey
-   or an active automation reads changes who gets mail. Treat that change
+   or an active automation reads changes who gets
+   mail. For a table, check `get_data_extension_usage` first. Treat that change
    as a send: say what live mail or audience changes and wait for an explicit yes.
