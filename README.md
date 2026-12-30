@@ -27,7 +27,7 @@ The plugin contains only text and configuration. It has no scripts, hooks or bac
 Claude Code:
 
 ```bash
-claude mcp add --transport http sentientmail https://app.sentientmail.com/api/mcp
+claude mcp add --scope user --transport http sentientmail https://app.sentientmail.com/api/mcp
 ```
 
 Hermes:
